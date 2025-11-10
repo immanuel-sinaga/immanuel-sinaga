@@ -17,4 +17,21 @@ Undergraduate student with an interest in in how systems and processes can be ma
 
   
 ## 💻 Language Usage
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=immanuel-sinaga&layout=compact&langs_count=8&stats_format=percentages" alt="Top Languages" />
+<table>
+  <tr>
+    <td valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=immanuel-sinaga&layout=compact&langs_count=8&stats_format=percentages" alt="Top Languages" />
+    </td>
+    <td valign="top" style="padding-left: 15px;">
+      <h4>External Code</h4>
+      <small>
+        <ul>
+          <li><h6>YOLO Fork</h6></li>
+          <li><h6>Online Snippets</h6></li>
+          <li><h6>AI Supported</h6></li>
+        </ul>
+      </small>
+    </td>
+  </tr>
+</table>
+
